@@ -1725,3 +1725,10 @@ html, body {
     padding: var(--spacing-md) var(--spacing-md) var(--spacing-lg);
   }
 }
+
+/* ---------- لوگوی منو ---------- */
+.nav-logo { display: flex; flex-shrink: 0; border-radius: 50%; box-shadow: 0 0 0 2px var(--border-color); }
+.nav-logo img { width: 40px; height: 40px; }
+@media (min-width: 769px) {
+  .main-nav .nav-links { flex: 1; }
+}
