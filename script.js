@@ -505,6 +505,7 @@ document.addEventListener("DOMContentLoaded", function () {
         "رستوران",
         "پینت",
         "paint",
+        "Englishidioms",
         "سایت",
       ],
     },
